@@ -1,0 +1,43 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+
+header {
+    padding-bottom: 5px;
+}
+
+header a {
+    color: #333;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 1.1em;
+    padding: 3px;
+    border-bottom: 2px solid transparent;
+}
+
+header a:hover {
+    color: #cc0000;
+}
+
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 10px 0 20px 0;
+}
+
+
+h1 {
+    font-size: 2em;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+
+.mylogo {
+    width: 150px;
+    height: auto;
+    border: 1px solid #000;
+}
