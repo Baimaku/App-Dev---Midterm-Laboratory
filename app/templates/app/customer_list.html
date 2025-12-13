@@ -2,12 +2,12 @@
 {% load static %}
 
 {% block content %}
-<a href="{% url 'blog_create' %}">+ New Blog Post</a>
+<a href="{% url 'customer_create' %}">+ New Customer Post</a>
 <div class="nav-right">
 </div>
-    {% for post in posts %}
+    {% for customer in customers %}
         <div class="post-entry">
-            <h2><a href="{% url 'blog_detail' post.pk %}">{{post.title}}</a></h2>
+            <h2><a href="{% url 'customer_detail' customer.pk %}">{{customer.title}}</a></h2>
             <p>{{post.body}}</p>
         </div>
     {% endfor %}

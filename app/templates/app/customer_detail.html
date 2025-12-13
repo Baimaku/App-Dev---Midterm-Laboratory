@@ -1,0 +1,12 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block content %}
+
+        <div class="customer-entry">
+            <h2><a href="">{{customer.title}}</a></h2>
+            <p>{{customer.body}}</p>
+        </div>
+    <a href="{% url 'customer_update' customer.pk %}">+ Edit Blog</a>
+    <a href="{% url 'customer_delete' customer.pk %}">+ Delete Blog</a>
+{% endblock content %}

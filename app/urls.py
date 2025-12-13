@@ -1,12 +1,12 @@
 from django.urls import path
-from .views import HomePageView, AboutPageView , BlogListView, BlogDetailView, BlogCreateView, BlogUpdateView, BlogDeleteView
+from .views import HomePageView, AboutPageView , CustomerListView, CustomerDetailView, CustomerCreateView, CustomerUpdateView, CustomerDeleteView
 
 urlpatterns = [
     path('', HomePageView.as_view(), name='home'),
     path('about/', AboutPageView.as_view(), name='about'),
-    path('blog/', BlogListView.as_view(), name='blog'),
-    path('blog/<int:pk>', BlogDetailView.as_view(), name='blog_detail'),
-    path('blog/create', BlogCreateView.as_view(), name='blog_create'),
-    path('blog/<int:pk>/edit', BlogUpdateView.as_view(), name='blog_update'),
-    path('blog/<int:pk>/delete', BlogDeleteView.as_view(), name='blog_delete'),
+    path('blog/', CustomerListView.as_view(), name='customer'),
+    path('blog/<int:pk>', CustomerDetailView.as_view(), name='customer_detail'),
+    path('blog/create', CustomerCreateView.as_view(), name='customer_create'),
+    path('blog/<int:pk>/edit', CustomerUpdateView.as_view(), name='customer_update'),
+    path('blog/<int:pk>/delete', CustomerDeleteView.as_view(), name='customer_delete'),
 ]
